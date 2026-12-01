@@ -1,0 +1,5 @@
+{
+  "rules": [
+    { "type": "refs", "kind": "publish", "provides": "plugin", "file": "index.json", "json": "plugins[*]", "name": "id", "version": "version" }
+  ]
+}
